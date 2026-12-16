@@ -35,9 +35,8 @@ export default function Page() {
       <h2 className="mb-4 text-xl font-semibold tracking-tighter">Connect with me</h2>
       <ul className="mb-8 space-y-2">
         <li>Email: <a href="mailto:mansi.sikarwar@example.com" className="hover:underline">sikarwarmansi1909@gmail.com</a></li>
-        <li>LinkedIn: <a href="https://linkedin.com/in/mansisikarwar" target="_blank" rel="noopener noreferrer" className="hover:underline">@MansiSikarwar</a></li>
-        <li>GitHub: <a href="https://github.com/Mansi2731" target="_blank" rel="noopener noreferrer" className="hover:underline">@Mansi2731</a></li>
-        <li>LeetCode: <a href="https://leetcode.com/u/mansisikarwar" target="_blank" rel="noopener noreferrer" className="hover:underline">@MansiSikarwar</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/sikarwarmansi/" target="_blank" rel="noopener noreferrer" className="hover:underline">@MansiSikarwar</a></li>
+        <li>GitHub: <a href="https://github.com/sikarwarmansi" target="_blank" rel="noopener noreferrer" className="hover:underline">@Mansi2731</a></li>
       </ul>
     </section>
   )
